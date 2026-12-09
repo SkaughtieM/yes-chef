@@ -1,4 +1,4 @@
 :HL["/yes-chef/_next/static/chunks/1maswcnbw9h8z.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"cook","h":96,"c":"$Q2"}]]
-0:{"b":"vRknK2feZAK2h8HluVeAz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mxjXkBRrc_rENLQaEtxlh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
